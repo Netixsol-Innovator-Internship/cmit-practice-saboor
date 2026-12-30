@@ -1,0 +1,26 @@
+{
+  "practice": {
+    "gpt-4": {
+      "English": 49,
+      "Roman Urdu": 83,
+      "Urdu": 192
+    },
+    "gpt-4o": {
+      "English": 49,
+      "Roman Urdu": 76,
+      "Urdu": 73
+    }
+  },
+  "shop": {
+    "gpt-4": {
+      "English": 60,
+      "Roman Urdu": 105,
+      "Urdu": 269
+    },
+    "gpt-4o": {
+      "English": 60,
+      "Roman Urdu": 95,
+      "Urdu": 96
+    }
+  }
+}

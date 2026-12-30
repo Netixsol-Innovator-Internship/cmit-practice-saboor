@@ -1,0 +1,7 @@
+﻿model,language,shop_sentences,total_sample_tokens,mean_input_tokens,messages_per_day,estimated_input_tokens_per_day
+gpt-4,English,10,60,6.0,200,1200
+gpt-4,Roman Urdu,10,105,10.5,200,2100
+gpt-4,Urdu,10,269,26.9,200,5380
+gpt-4o,English,10,60,6.0,200,1200
+gpt-4o,Roman Urdu,10,95,9.5,200,1900
+gpt-4o,Urdu,10,96,9.6,200,1920

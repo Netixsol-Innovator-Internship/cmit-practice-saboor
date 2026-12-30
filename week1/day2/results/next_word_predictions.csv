@@ -1,0 +1,16 @@
+﻿model,prompt,rank,candidate,token_id,next_token_probability
+distilbert/distilgpt2,The price of this item is,1,currently,3058,0.03380359
+distilbert/distilgpt2,The price of this item is,2,not,407,0.03190098
+distilbert/distilgpt2,The price of this item is,3,set,900,0.02557553
+distilbert/distilgpt2,The price of this item is,4,up,510,0.02549683
+distilbert/distilgpt2,The price of this item is,5,now,783,0.02416608
+distilbert/distilgpt2,Please send your order to,1,the,262,0.11303062
+distilbert/distilgpt2,Please send your order to,2,me,502,0.07162634
+distilbert/distilgpt2,Please send your order to,3,us,514,0.06403495
+distilbert/distilgpt2,Please send your order to,4,our,674,0.02553789
+distilbert/distilgpt2,Please send your order to,5,a,257,0.02094752
+distilbert/distilgpt2,Your order will arrive,1,in,287,0.2136236
+distilbert/distilgpt2,Your order will arrive,2,at,379,0.20070377
+distilbert/distilgpt2,Your order will arrive,3,within,1626,0.13340104
+distilbert/distilgpt2,Your order will arrive,4,on,319,0.0587312
+distilbert/distilgpt2,Your order will arrive,5,with,351,0.02594793

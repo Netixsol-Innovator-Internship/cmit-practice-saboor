@@ -1,0 +1,61 @@
+﻿group,sentence_id,language,text,gpt-4,gpt-4o
+practice,1,English,Good morning.,3,3
+practice,1,Roman Urdu,Subah bakhair.,6,5
+practice,1,Urdu,صبح بخیر۔,8,4
+practice,2,English,How are you?,4,4
+practice,2,Roman Urdu,Aap kaise hain?,7,6
+practice,2,Urdu,آپ کیسے ہیں؟,16,4
+practice,3,English,I am learning English.,5,5
+practice,3,Roman Urdu,Main English seekh raha hoon.,9,8
+practice,3,Urdu,میں انگریزی سیکھ رہا ہوں۔,28,9
+practice,4,English,Please open the door.,5,5
+practice,4,Roman Urdu,Meherbani karke darwaza kholen.,13,12
+practice,4,Urdu,مہربانی کر کے دروازہ کھولیں۔,27,12
+practice,5,English,The weather is cold today.,6,6
+practice,5,Roman Urdu,Aaj mausam thanda hai.,9,8
+practice,5,Urdu,آج موسم ٹھنڈا ہے۔,23,9
+practice,6,English,Where is the book?,5,5
+practice,6,Roman Urdu,Kitab kahan hai?,6,6
+practice,6,Urdu,کتاب کہاں ہے؟,16,6
+practice,7,English,Thank you for your help.,6,6
+practice,7,Roman Urdu,Aap ki madad ka shukriya.,11,11
+practice,7,Urdu,آپ کی مدد کا شکریہ۔,18,8
+practice,8,English,We will meet tomorrow.,5,5
+practice,8,Roman Urdu,Hum kal milenge.,5,5
+practice,8,Urdu,ہم کل ملیں گے۔,16,6
+practice,9,English,The train is late.,5,5
+practice,9,Roman Urdu,Train dair se hai.,6,5
+practice,9,Urdu,ٹرین دیر سے ہے۔,16,6
+practice,10,English,Please drink some water.,5,5
+practice,10,Roman Urdu,Meherbani karke pani piyen.,11,10
+practice,10,Urdu,مہربانی کر کے پانی پیئیں۔,24,9
+shop,1,English,Your order is ready.,5,5
+shop,1,Roman Urdu,Aap ka order tayyar hai.,9,8
+shop,1,Urdu,آپ کا آرڈر تیار ہے۔,21,7
+shop,2,English,The notebook costs 250 rupees.,8,8
+shop,2,Roman Urdu,Notebook ki qeemat 250 rupay hai.,13,11
+shop,2,Urdu,نوٹ بک کی قیمت 250 روپے ہے۔,26,10
+shop,3,English,We deliver in two days.,6,6
+shop,3,Roman Urdu,Hum do din mein delivery karte hain.,10,9
+shop,3,Urdu,ہم دو دن میں ڈیلیوری کرتے ہیں۔,32,10
+shop,4,English,Please share your address.,5,5
+shop,4,Roman Urdu,Apna pata bhej dein.,9,7
+shop,4,Urdu,اپنا پتہ بھیج دیں۔,19,8
+shop,5,English,This pen is available in blue.,7,7
+shop,5,Roman Urdu,Yeh pen neelay rang mein dastiyab hai.,13,12
+shop,5,Urdu,یہ قلم نیلے رنگ میں دستیاب ہے۔,29,10
+shop,6,English,Your payment is confirmed.,5,5
+shop,6,Roman Urdu,Aap ki payment confirm ho gayi hai.,10,10
+shop,6,Urdu,آپ کی ادائیگی کی تصدیق ہو گئی ہے۔,35,13
+shop,7,English,The red folder is sold out.,7,7
+shop,7,Roman Urdu,Laal folder khatam ho gaya hai.,11,10
+shop,7,Urdu,سرخ فولڈر ختم ہو گیا ہے۔,26,9
+shop,8,English,Would you like a discount?,6,6
+shop,8,Roman Urdu,Kya aap discount chahte hain?,10,10
+shop,8,Urdu,کیا آپ رعایت چاہتے ہیں؟,27,8
+shop,9,English,We accept cash on delivery.,6,6
+shop,9,Roman Urdu,Hum cash on delivery qabool karte hain.,12,10
+shop,9,Urdu,ہم کیش آن ڈیلیوری قبول کرتے ہیں۔,33,11
+shop,10,English,Please check your parcel.,5,5
+shop,10,Roman Urdu,Apna parcel check kar lein.,8,8
+shop,10,Urdu,اپنا پارسل چیک کر لیں۔,21,10
