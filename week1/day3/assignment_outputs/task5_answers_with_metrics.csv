@@ -1,0 +1,141 @@
+﻿Model,Question No,Language,Question,Answer,Seconds,Peak GPU GiB,Output tokens,Tokens per second
+Qwen/Qwen3.5-2B,1,English,How can a small business increase its sales?,"Increasing sales for a small business is a multifaceted challenge that requires a blend of strategic planning, customer relationship management, and operational efficiency. Since small businesses often have limited resources, the most effective approach usually involves focusing on high-impact, low-cost strategies.
+
+Here is a comprehensive guide to boosting sales, categorized by key areas:
+
+### 1. Optimize Your Marketing and Visibility
+Your marketing efforts should be targeted and consistent.
+*   **Leverage Local SEO:** Ensure your business appears when people search for your products or services in their specific area. Optimize your Google Business Profile with accurate hours, photos, and reviews.
+*   **Content Marketing:** Create valuable content (blogs, videos, infographics) that solves",7.737828583999999,4.158667087554932,150,19.38528339981123
+Qwen/Qwen3.5-2B,2,English,What are the benefits of digital marketing for businesses?,"Digital marketing has become an indispensable tool for businesses of all sizes, offering a range of benefits that go far beyond traditional advertising. By leveraging the internet and digital platforms, companies can reach audiences more effectively, measure results in real-time, and adapt quickly to market changes.
+
+Here are the key benefits of digital marketing for businesses:
+
+### 1. Targeted and Precise Audience Reach
+Unlike traditional media where you often pay for broad exposure, digital marketing allows for **hyper-targeting**.
+*   **Demographics & Interests**: You can narrow down your audience by age, location, gender, income level, and specific interests.
+*   **Behavioral Data**: Platforms like Google and Facebook provide data on user behavior, allowing you to",7.57232171000004,4.158703327178955,150,19.80898405332005
+Qwen/Qwen3.5-2B,3,English,How can a business improve customer satisfaction?,"Improving customer satisfaction is a continuous process that requires a shift from a transactional mindset to a **relationship-based one**. It involves understanding what makes customers happy, delivering value consistently, and ensuring they feel heard and valued.
+
+Here are several strategic approaches businesses can take to enhance customer satisfaction:
+
+### 1. Prioritize Customer Experience (CX)
+The customer journey is rarely linear; it often involves multiple touchpoints (e.g., website, support chat, in-store interaction, post-purchase email).
+*   **Holistic View:** Map out the entire journey and identify friction points where customers get frustrated.
+*   **Consistency:** Ensure the experience is seamless across all channels. If a customer has a bad experience on the website",7.572032006999962,4.158629894256592,150,19.809741937346878
+Qwen/Qwen3.5-2B,4,English,What are the common challenges faced by startups?,"Startups are often described as ""high-risk, high-reward"" ventures, but this comes with a unique set of hurdles that differ significantly from established companies. Here are the most common challenges faced by startups:
+
+### 1. Resource Scarcity and Funding
+One of the most immediate hurdles is the lack of capital.
+*   **Bootstrapping vs. Venture Capital:** Early-stage startups often have to choose between bootstrapping (relying on internal cash flow) and seeking venture capital (VC). Bootstrapping limits growth speed and market reach, while VC provides money but often comes with strict equity stakes and pressure for rapid returns.
+*   **Cash Flow Management:** Even with funding, startups face unpredictable cash flow cycles.",7.640732054000011,4.158667087554932,150,19.631626778676694
+Qwen/Qwen3.5-2B,5,Roman Urdu,Chotay business ko zyada customers kaisay mil saktay hain?,"Chotay business (small business) mein customers ko attract karna aur maintain karna ek bada challenge hai kyunki aapke paas bade brands ki tarah bada marketing budget nahi hota. Lekin, aapki zaroorat sirf ""bade"" nahi, balki **""relevant"" (sachai aur value)** aur **""consistent"" (sachai aur consistency)** hai.
+
+Yahan kuch practical tareeke hain jinse aap apne chote business ko zyada customers ko milwa sakte hain:
+
+### 1. **Sachai aur Quality (Trust Building)**
+Chote business mein logon ko trust chahiye hota hai. Agar aap",7.6022110590000125,4.158995628356934,150,19.7311017591941
+Qwen/Qwen3.5-2B,6,Roman Urdu,Business mein profit increase karnay ke liye kya karna chahiye?,"Business mein profit increase karna ek complex process hai jisme aapke business model, market conditions aur management skills ka sabse bada asar padta hai. Profit ko badhane ke liye aapko iske **4 main pillars** par focus karna chahiye:
+
+### 1. Cost Control aur Efficiency (Sabse Zaroori)
+Profit ka formula hai: **Revenue - Cost = Profit**. Agar aapki costs zyada ho jayein, toh profit kam ho jayega.
+*   **Operational Efficiency:** Apne processes ko optimize karein. Kya aap kuch kaam manually karte hain jahan automation ka use kar sakte hain?
+",8.056758787999968,4.158995628356934,150,18.617908757975417
+Qwen/Qwen3.5-2B,7,Roman Urdu,Online business start karnay ke liye kya zaroori hai?,"Online business shuru karna ek bahut hi aasan aur accessible process hai, lekin isme thodi **preparation aur planning** ki zaroorat hoti hai. Agar aapko shuruwat mein kuch zaroori cheezein nahi hain, toh aapka business fail hone ka khatra bhi bada ho sakta hai.
+
+Yahan kuch **zaroori cheezein** diye gaye hain jo aapko shuru karne se pehle ya shuru karne ke waqt samajhni chahiye:
+
+### 1. Clear Idea aur Niche (Market Research)
+Sabse pehle aapko pata hona chahiye",7.501838078999981,4.15892219543457,150,19.995099656962402
+Qwen/Qwen3.5-2B,8,Urdu,ایک کامیاب کاروبار شروع کرنے کے لیے کن چیزوں کی ضرورت ہوتی ہے؟,"ایک کامیاب کاروبار شروع کرنے کے لیے صرف ایک بڑا سرمایہ یا بہترین نام کافی نہیں ہوتا۔ کامیابی کا بنیادی اصول یہ ہے کہ آپ کا **مشکل حل** (Problem Solver) بنیں۔
+
+یہاں کامیاب کاروبار کے لیے اہم ضروریات اور مراحل کی تفصیل دی گئی ہے:
+
+### 1. واضح مشکل اور حل (The Problem & Solution)
+سب سے پہلے آپ کا کام کیا ہے؟
+*   **مشکل کی شناخت:** آپ کی ضرورت کیسے پوری کی جاتی ہے؟
+*   **حل کی وضاحت:** آپ اس مشکل کو کیس",7.602883670999972,4.159180164337158,150,19.72935618785697
+Qwen/Qwen3.5-2B,9,Urdu,کاروبار میں گاہکوں کا اعتماد کیسے حاصل کیا جا سکتا ہے؟,"گاہکوں کا اعتماد ایک انتہائی اہم مقصد ہے، کیونکہ یہ آپ کی سب سے بڑی سرمایہ کاری ہے۔ اعتماد حاصل کرنے کے لیے آپ کو اپنے **مضابطہ (Professionalism)**، **شفافیت (Transparency)** اور **مہارت (Expertise)** کو ظاہر کرنا ہوگا۔
+
+یہاں کچھ کلیدی طریقے ہیں جو آپ کا اعتماد بڑھانے میں مدد دے سکتے ہیں:
+
+### 1. صاف و شفاف معلومات فراہم کریں
+گاہک کو یہ یقین دلائیں کہ آپ ان کی ضروریات سمجھتے",7.5849518669999725,4.159107685089111,150,19.77599892922307
+Qwen/Qwen3.5-2B,10,Urdu,چھوٹے کاروبار کو ترقی دینے کے لیے کون سی حکمت عملی اپنانی چاہیے؟,"چھوٹے کاروبار (Small Business) کو ترقی دینے کے لیے سب سے اہم حکمت عملی یہ ہے کہ **مستقل اور مستقل (Stable) بنائیں**، لیکن اس کے ساتھ ساتھ **تقنologue (Tech-savvy)** بنائیں۔ چھوٹے کاروبار میں مالیاتی پابندیاں زیادہ ہوتی ہیں، اس لیے ""مہارت"" اور ""مستحکمہ"" دونوں کو ایک ساتھ دینا ضروری ہے۔
+
+یہاں کچھ کلیدی حکمت عملیاں ہیں جو آپ کو ترقی کے راستے لے سکتی ہیں",7.558340047999991,4.15950870513916,150,19.845627353018
+Qwen/Qwen3.5-4B,1,English,How can a small business increase its sales?,"Increasing sales for a small business requires a mix of strategic planning, customer engagement, and operational efficiency. Since resources are often limited, it's best to focus on high-impact activities rather than spreading yourself too thin.
+
+Here is a comprehensive guide on how a small business can boost its sales:
+
+### 1. Optimize Your Online Presence
+In today's digital age, your website and social media are your storefronts.
+*   **Website Optimization**: Ensure your site is mobile-friendly, loads quickly, and has clear calls-to-action (CTAs). If you sell products, make the checkout process as frictionless as possible.
+*   **Local SEO**: Optimize your Google Business Profile so local customers can find you easily. Use",10.189309571999956,8.531116008758545,150,14.721311482398901
+Qwen/Qwen3.5-4B,2,English,What are the benefits of digital marketing for businesses?,"Digital marketing has become an indispensable tool for modern businesses, offering a wide range of advantages that traditional marketing methods often cannot match. Here are the key benefits:
+
+### 1. **Targeted Reach and Precision**
+Unlike broad traditional advertising, digital marketing allows businesses to target specific audiences based on demographics, interests, behaviors, and location.
+*   **Benefit:** You only pay for and show ads to people likely to be interested in your product, reducing waste and increasing conversion rates.
+
+### 2. **Cost-Effectiveness**
+Digital channels often have a lower barrier to entry compared to TV, radio, or print media.
+*   **Benefit:** Small businesses can compete with larger corporations by utilizing social media, content",10.381492315999935,8.531195163726807,150,14.44878977262453
+Qwen/Qwen3.5-4B,3,English,How can a business improve customer satisfaction?,"Improving customer satisfaction is a continuous journey that requires a blend of strategic planning, operational excellence, and genuine empathy. Here are several key strategies businesses can implement to elevate the customer experience:
+
+### 1. Listen Actively and Act on Feedback
+You cannot improve what you do not measure.
+*   **Gather Feedback:** Use surveys (NPS, CSAT), social media monitoring, and direct interviews to understand customer pain points.
+*   **Close the Loop:** Don't just collect data; show customers that their feedback matters. If a customer complains, follow up to ensure the issue is resolved.
+*   **Iterate:** Use insights to refine products, services, and processes.
+
+### 2. Personalize the",10.34884746199998,8.531035423278809,150,14.494367662755321
+Qwen/Qwen3.5-4B,4,English,What are the common challenges faced by startups?,"Starting a business is an exciting journey, but it is also fraught with significant hurdles. While every startup has unique circumstances, most face a core set of common challenges that can determine their survival or success.
+
+Here are the most prevalent challenges startups encounter:
+
+### 1. Funding and Cash Flow
+This is often cited as the number one reason startups fail.
+*   **Raising Capital:** Securing enough seed funding, venture capital, or angel investment can be incredibly difficult, especially in a tough economic climate.
+*   **Burn Rate:** Startups often operate with limited resources. If the money spent on operations (the burn rate) exceeds the revenue generated, the company runs out of cash quickly.
+*   **Valuation Dis",10.120973461999938,8.531116008758545,150,14.82070875525836
+Qwen/Qwen3.5-4B,5,Roman Urdu,Chotay business ko zyada customers kaisay mil saktay hain?,"Choti business (Small Business) ko zyada customers milane ke liye aapko **strategic planning** aur **consistent effort** ki zaroorat hoti hai. Chote business mein quality aur personal touch badi taqat ban sakti hai.
+
+Yahan kuch practical aur effective tareeqay hain jinse aap apne business ko grow kar sakte hain:
+
+### 1. Social Media par Active Rahein (Digital Marketing)
+Aaj kal har business ke liye online presence zaroori hai.
+*   **Platform Selection:** Apne target audience ke hisaab se platform chunein. Agar aapki audience young hai toh **Instagram** aur **Tik",11.061311991000025,8.531832695007324,150,13.560778334617689
+Qwen/Qwen3.5-4B,6,Roman Urdu,Business mein profit increase karnay ke liye kya karna chahiye?,"Business mein profit badhane ke liye sirf ek tarika nahi hota, balki aapko apne business model ko samajh kar **strategic steps** lena honge. Profit badhne ka formula simple hai:
+
+$$Profit = Revenue - Expenses$$
+
+Is equation ko badhane ke liye aapko ya toh **Revenue (Aam)** badhani hain ya **Expenses (Kharche)** kam karne hain, ya dono ka combination. Yahan kuch practical aur effective steps diye gaye hain:
+
+### 1. Revenue (Aam) Badhane ke Tarike
+Agar aapke products ya services ki quality acchi hai,",10.345841964999977,8.531832695007324,150,14.498578318463647
+Qwen/Qwen3.5-4B,7,Roman Urdu,Online business start karnay ke liye kya zaroori hai?,"Online business shuru karna aaj kal bahut aasaan hai, lekin iske peeche kuch **zaroori cheezein (requirements)** hain jo aapko samajhni chahiye taaki aapka business sustainable ho sake.
+
+Yahan maine zaroori cheezon ko categories mein baata hai:
+
+### 1. Technical Requirements (Zaroori Tools)
+Business shuru karne ke liye aapko basic digital infrastructure ki zaroorat hogi:
+*   **Computer ya Laptop:** Editing, research aur management ke liye.
+*   **Smartphone:** Marketing aur customer se connect karne ke liye.
+*   **Internet Connection",10.89755706699998,8.531672954559326,150,13.764552833059303
+Qwen/Qwen3.5-4B,8,Urdu,ایک کامیاب کاروبار شروع کرنے کے لیے کن چیزوں کی ضرورت ہوتی ہے؟,"ایک کامیاب کاروبار شروع کرنا صرف پیسے لگانے کا نام نہیں ہے، بلکہ یہ ایک جامع منصوبہ بندی اور ہوشیار مینجمنٹ کا عمل ہے۔ کامیابی کے لیے درج ذیل اہم چیزوں کی ضرورت ہوتی ہے:
+
+### 1. واضح اور قابلِ عمل منصوبہ بندی (Business Plan)
+کاروبار شروع کرنے سے پہلے ایک مضبوط منصوبہ بنانا ضروری ہے۔ اس میں یہ شامل ہونا چاہیے کہ:
+*   آپ کا کاروبار کیا ہے اور اس کی مارکیٹ میں کس طرح کی ضرورت ہے؟
+*   آپ کی مقابل",10.316919289999987,8.53223180770874,150,14.539223946957929
+Qwen/Qwen3.5-4B,9,Urdu,کاروبار میں گاہکوں کا اعتماد کیسے حاصل کیا جا سکتا ہے؟,"کاروبار میں گاہکوں کا اعتماد (Customer Trust) حاصل کرنا سب سے بڑا چیلنج اور سب سے بڑا فائدہ ہے۔ جب گاہک آپ پر اعتماد رکھتا ہے، تو وہ صرف ایک بار خریداری نہیں کرتا بلکہ آپ کے ساتھ طویل مدتی تعلق قائم کرتا ہے۔
+
+یہاں گاہکوں کے اعتماد کو مضبوط بنانے کے لیے کچھ مؤثر حکمت عملی دی گئی ہیں:
+
+### 1. شفافیت اور سچائی (Transparency and Honesty)
+سب سے پہلے اور سب سے اہم اصول یہ ہے کہ آپ اپنی",10.229018125000039,8.532073497772217,150,14.66416406413391
+Qwen/Qwen3.5-4B,10,Urdu,چھوٹے کاروبار کو ترقی دینے کے لیے کون سی حکمت عملی اپنانی چاہیے؟,"چھوٹے کاروبار (SMEs) کو ترقی دینے کے لیے صرف ایک حکمت عملی کافی نہیں ہوتی، بلکہ ایک جامع اور مسلسل منصوبہ بندی کی ضرورت ہوتی ہے۔ کامیاب چھوٹے کاروبار کی ترقی کے لیے درج ذیل کلیدی حکمت عملیوں پر عمل کرنا بہت ضروری ہے:
+
+### 1. مارکیٹ کا درست جائزہ (Market Research)
+کاروبار شروع کرنے سے پہلے یا اس کے دوران یہ یقینی بنانا ضروری ہے کہ آپ کا پروڈکٹ یا سروس اصل میں کسی مسئلے کو حل کرتی",10.016018992999989,8.53294849395752,150,14.97600994016008

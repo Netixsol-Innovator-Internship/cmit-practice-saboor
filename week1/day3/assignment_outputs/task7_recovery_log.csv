@@ -1,0 +1,2 @@
+﻿Timestamp UTC,Fault,Error,Cause,Action,Status
+2026-12-30T10:26:57.968971+00:00,Simulated missing output directory,FileNotFoundError,Parent directory missing,Create parent directory and retry,Recovered

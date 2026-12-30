@@ -1,0 +1,8 @@
+{
+  "Timestamp UTC": "2026-12-30T10:26:57.968971+00:00",
+  "Fault": "Simulated missing output directory",
+  "Error": "FileNotFoundError",
+  "Cause": "Parent directory missing",
+  "Action": "Create parent directory and retry",
+  "Status": "Recovered"
+}

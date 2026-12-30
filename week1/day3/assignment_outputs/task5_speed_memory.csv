@@ -1,0 +1,3 @@
+﻿Model,Answers,Mean_seconds,Mean_tokens_per_second,Max_peak_GPU_GiB
+Qwen/Qwen3.5-2B,10,7.643,19.633,4.16
+Qwen/Qwen3.5-4B,10,10.391,14.449,8.533

@@ -1,0 +1,81 @@
+﻿Model,Question No,Language,Question,Temperature,Answer,Seconds,Peak GPU GiB,Output tokens,Tokens per second
+Qwen/Qwen3.5-2B,1,English,How can a small business increase its sales?,0.2,"Increasing sales for a small business is a multifaceted challenge that often requires a blend of strategic planning, customer relationship management, and operational efficiency. Since small businesses typically have limited budgets, the most effective approach usually involves **high-impact, low-cost tactics** combined with **sustainable growth strategies**.
+
+Here is a comprehensive guide to boosting sales:
+
+### 1. Master Your Customer Relationship
+The foundation of any successful sales strategy is knowing your customers.
+*   **Personalization**: Move beyond generic emails. Use data to tailor your messaging. For example, if a customer buys a specific product, send them a follow-up with a relevant case study or a discount code for a complementary item.
+*   **Loyalty Programs**:",7.791729004999979,4.163050651550293,150,19.251182876579062
+Qwen/Qwen3.5-2B,1,English,How can a small business increase its sales?,1.2,"Increasing sales for a small business is a multifaceted challenge that often requires shifting the focus from just getting people to your products (traffic) to getting people to buy what you offer (conversion).
+
+Here is a comprehensive strategy to help your small business grow sales, broken down by actionable steps:
+
+### 1. Optimize Your Online Presence
+The majority of small business sales now happen online, so making your website conversion-focused is crucial.
+*   **Improve User Experience (UX):** Ensure your website loads fast, is mobile-friendly, and is easy to navigate. Slow loading times are a leading cause of cart abandonment.
+*   **Write Compelling Copy:** Don't just list products. Use ""benefit-driven"" copy that",7.5930089890000545,4.163050651550293,150,19.755014147527557
+Qwen/Qwen3.5-2B,5,Roman Urdu,Chotay business ko zyada customers kaisay mil saktay hain?,0.2,"Chotay business (small business) mein customers ko attract karna aur maintain karna ek aamtaur par mushkil kaam hai kyunki aapke paas bade brands ki tarah bada marketing budget nahi hota. Lekin, aapki zaroorat sirf ""bade"" marketing nahi, balki **personalized aur relevant** content hai.
+
+Yahan kuch practical tareeke hain jinse aap apne chote business ko zyada customers ko attract kar sakte hain:
+
+### 1. **Social Media ka sahi istemal karein**
+Social media aapke paas sabse zyada audience hai, lekin sirf post karna ka",7.5665000359999794,4.163154125213623,150,19.824225108878384
+Qwen/Qwen3.5-2B,5,Roman Urdu,Chotay business ko zyada customers kaisay mil saktay hain?,1.2,"Chotay business (small business) kaafi meherbaan aur competitive hai, lekin customers dhyan mein rakhkar grow karna bahut aasan hai. Iske liye aapko focus rakhna zaroori hai ki aapka product/service **problem solve karta hai** aur **customer ki pain points solve karta hai**.
+
+Chotay business ko zyada customers leke rakhne ke kuch practical tareeke neeche diye gaye hain:
+
+### 1. **SEO (Search Engine Optimization) ka Zaroori Hawa**
+Jab log sochenge ki ""Best [Product Name] for [Location]?"" puchenge, toh un",7.840310518000024,4.163154125213623,150,19.13189530639449
+Qwen/Qwen3.5-2B,8,Urdu,ایک کامیاب کاروبار شروع کرنے کے لیے کن چیزوں کی ضرورت ہوتی ہے؟,0.2,"کامیاب کاروبار شروع کرنے کے لیے صرف ایک بڑا سرمایہ لگانا کافی نہیں ہوتا۔ یہ ایک پچھلے 10 سال کی ترقی ہے جس میں **تفصیلی منصوبہ بندی**، **مہارتوں کی فراہمی** اور **صبر** کا اہم کردار ادا کرتا ہے۔
+
+یہاں کامیاب کاروبار کے لیے بنیادی ضروریات اور ان کا تفصیلی جائزہ دیا گیا ہے:
+
+### 1. واضح اور قابلِ عمل منصوبہ بندی (Clear Business Plan)
+*   **مشکل کا تعین:** آپ کی ضرورت کیا ہے؟",7.622743202999914,4.163211822509766,150,19.677955298424305
+Qwen/Qwen3.5-2B,8,Urdu,ایک کامیاب کاروبار شروع کرنے کے لیے کن چیزوں کی ضرورت ہوتی ہے؟,1.2,"اگر آپ اپنا ایک کامیاب کاروبار شروع کرنا چاہتے ہیں تو اس کے لیے ایک ہی چیز کی جیڑھی نہیں بلکہ **کمیونسٹک (تجزائیدگار)** کی ضرورت ہوتی ہے۔ یہ چیز **پیشہ ورائی، تجربہ اور صبر** ہیں۔
+
+یکھیندے ہیں کہ کامیابی کے لیے کچھ اہم چیزوں کی ضرورت کیوں ہے:
+
+### 1. حقیقی مشکل سے مشکل کی شق (Resilience)
+تمام کامیاب کوششوں میں ایک چیز کا ہونا پڑتا ہے جو کسی اور کے لیے متعارف نہ ہو۔",7.758283226999993,4.163211822509766,150,19.33417427685257
+Qwen/Qwen3.5-4B,1,English,How can a small business increase its sales?,0.2,"Increasing sales for a small business requires a strategic mix of optimizing existing operations, leveraging marketing channels, and building strong customer relationships. Since resources are often limited, it's best to focus on high-impact, low-cost strategies.
+
+Here is a comprehensive guide on how a small business can boost its sales:
+
+### 1. Deepen Customer Relationships
+The most cost-effective way to grow sales is to retain existing customers rather than constantly chasing new ones.
+*   **Implement a Loyalty Program:** Reward repeat purchases with discounts, points, or exclusive access. This encourages customers to return and increases their lifetime value.
+*   **Personalized Communication:** Use email marketing or SMS to send personalized recommendations based on past purchase history. Customers appreciate feeling",10.44487063500003,8.531116008758545,150,14.36111611544144
+Qwen/Qwen3.5-4B,1,English,How can a small business increase its sales?,1.2,"Increasing sales for a small business often requires a mix of strategic planning, focused marketing, and operational improvements. Since resources are typically limited, the key is to **do a few things very well** rather than spreading yourself thin.
+
+Here is a comprehensive guide on how to drive sales growth:
+
+### 1. Master Your Local SEO and Digital Presence
+Before you run ads, make sure potential customers can find you.
+*   **Google Business Profile:** Claim your profile and keep it updated with photos, hours, and reviews. This is critical for local searches like ""coffee shop near me.""
+*   **Website Optimization:** Ensure your site is mobile-friendly, loads quickly, and has clear calls-to-action (CTAs). A 4",10.586498389999974,8.531116008758545,150,14.168990961325822
+Qwen/Qwen3.5-4B,5,Roman Urdu,Chotay business ko zyada customers kaisay mil saktay hain?,0.2,"Chotay business (Small Business) ko zyada customers milane ke liye aapko **strategic planning** aur **consistent effort** ki zaroorat hoti hai. Badi companies ke paas budget hota hai, lekin chote business ko creativity aur personal touch par depend karna padta hai.
+
+Yahan kuch practical aur effective tareeqay hain jinse aap apne business ko grow kar sakte hain:
+
+### 1. Social Media par Active Rahein (Digital Marketing)
+Aaj kal social media sabse tez tareeqa hai customers ko dhoondne ka.
+*   **Platform Selection:** Apne business ke hisaab se sahi platform chunein.",10.38789534800003,8.531832695007324,150,14.43988363137287
+Qwen/Qwen3.5-4B,5,Roman Urdu,Chotay business ko zyada customers kaisay mil saktay hain?,1.2,"Chote business (small business) ko zyada customers milne ke liye consistent strategy aur innovation zaroori hota hai. Yeh sirf luck par nirbhar nahi karta, balki mehnat aur sahi marketing par.
+
+Yahan kuch practical aur effective tarike diye gaye hain jinse aap apne business ko grow kar sakte hain:
+
+### 1. Social Media par Active Rahein (Digital Presence)
+Aaj kal har business ka social media hona zaroori hai.
+*   **Platform Select Karein:** Agar aapke products visual hain toh **Instagram** ya **Facebook** best rahenge. Agar aapki service hai ya local audience",10.574689141000022,8.531832695007324,150,14.184814134953841
+Qwen/Qwen3.5-4B,8,Urdu,ایک کامیاب کاروبار شروع کرنے کے لیے کن چیزوں کی ضرورت ہوتی ہے؟,0.2,"ایک کامیاب کاروبار شروع کرنا صرف پیسے لگانے کا نام نہیں، بلکہ یہ ایک مکمل منصوبہ بندی اور حکمت عملی کا عمل ہے۔ کامیابی کے لیے درج ذیل اہم چیزوں کی ضرورت ہوتی ہے:
+
+### 1. درست مارکیٹ ریسرچ (Market Research)
+کاروبار شروع کرنے سے پہلے یہ یقینی بنانا ضروری ہے کہ آپ کا پروڈکٹ یا سروس واقعی کسی مسئلے کو حل کرتی ہے۔
+*   **تواناؤں کا تجزیہ:** آپ کی موجودہ ضروریات اور مارکیٹ کی ضروریات کا",10.22850387599999,8.53223180770874,150,14.664901320706127
+Qwen/Qwen3.5-4B,8,Urdu,ایک کامیاب کاروبار شروع کرنے کے لیے کن چیزوں کی ضرورت ہوتی ہے؟,1.2,"ایک کامیاب کاروبار کی بنیاد کھڑی کرنا صرف پیسہ لگانے سے مختلف نہیں ہوتا; اس میں بہت سی کلیدی اور جوڑی جاتی چیزوں کا احاطہ ہوتا ہے۔ یہاں ایک کامیاب کاروبار حاصل کرنے کے لیے ضروری بنیادی چیزوں کی فہرست پیشِ عرض ہے:
+
+### 1. واضح اور پائیدار مارکیٹ رسائی (Market Demand)
+سب سے اہم پہلو یہ ہے کہ آپ اس بات کا یقین رکھیں کہ آپ کا پیداوار یا خدمات کوئی لوگ واقعی ضرورت محسوس کر رہے ہیں۔
+",10.472030227000005,8.53223180770874,150,14.323870037469472
