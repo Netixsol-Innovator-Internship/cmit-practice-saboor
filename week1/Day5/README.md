@@ -21,3 +21,8 @@ This folder contains the Day 5 model evaluation and presentation materials.
 ## Result
 
 The manual score sheet gives Qwen3.5-4B **37/40**, compared with **31/40** for Qwen3.5-2B. Qwen3.5-4B averaged **2.00/2** in English, **2.00/2** in Roman Urdu and **1.50/2** in Urdu. It was slower in this run: **5.560 seconds** average answer time and **16.119 tokens/second**, compared with Qwen3.5-2B at **3.758 seconds** and **22.039 tokens/second**. The recommendation selects Qwen3.5-4B for answer quality and notes speed as its weakness.
+
+## Submission checklist
+
+- This README explains how to run the notebook and records the final result above.
+- The submitted Day5 files were checked before upload; they contain no secret keys, phone numbers or real customer data.
