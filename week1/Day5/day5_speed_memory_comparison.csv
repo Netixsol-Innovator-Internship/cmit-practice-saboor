@@ -1,0 +1,3 @@
+﻿Model,Answers,Total quality score (out of 40),English average score (out of 2),Roman Urdu average score (out of 2),Urdu average score (out of 2),Average response time (seconds),Average tokens per second,Peak GPU memory (GiB)
+Qwen/Qwen3.5-2B,20,31,2.0,1.67,0.83,3.758,22.039,4.173
+Qwen/Qwen3.5-4B,20,37,2.0,2.0,1.5,5.56,16.119,8.57
